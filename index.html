@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Halloween – Đêm Linh Hồn</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Creepster', cursive; }
+
+    /* Linh hồn bay */
+    .ghost {
+      position: absolute;
+      width: 60px;
+      opacity: 0.8;
+      animation: floatGhost linear infinite;
+    }
+
+    @keyframes floatGhost {
+      0%   { transform: translateY(100vh) translateX(0) scale(1); opacity: 0; }
+      10%  { opacity: 1; }
+      50%  { transform: translateY(40vh) translateX(50px) scale(1.05); }
+      100% { transform: translateY(-100px) translateX(-50px) scale(1); opacity: 0; }
+    }
+
+    /* Sương mù */
+    .fog {
+      background: radial-gradient(circle at center, rgba(255,255,255,0.15), transparent 70%);
+      animation: fogMove 20s linear infinite;
+    }
+
+    @keyframes fogMove {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-b from-black via-gray-900 to-black text-orange-300 overflow-x-hidden">
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center justify-center text-center">
+  <div class="absolute inset-0 fog w-[200%] h-full"></div>
+
+  <div class="relative z-10">
+    <h1 class="text-6xl md:text-8xl drop-shadow-[0_0_20px_orange]">🎃 HALLOWEEN NIGHT 🎃</h1>
+    <p class="mt-6 text-xl md:text-2xl text-orange-200">Đêm của linh hồn – Bí ẩn – Ma mị</p>
+    <a href="#history" class="inline-block mt-8 px-8 py-3 bg-orange-500 text-black rounded-xl shadow-lg hover:bg-orange-400 transition">Khám phá</a>
+  </div>
+</section>
+
+<!-- LỊCH SỬ HALLOWEEN -->
+<section id="history" class="py-20 px-6 max-w-6xl mx-auto">
+  <h2 class="text-4xl mb-6 text-center">🕯️ Nguồn Gốc Halloween</h2>
+  <p class="text-lg leading-relaxed text-orange-200">
+    Halloween bắt nguồn từ lễ hội Samhain của người Celt cổ đại. Họ tin rằng vào đêm 31/10,
+    ranh giới giữa người sống và người chết trở nên mong manh, cho phép các linh hồn quay trở lại trần gian.
+  </p>
+</section>
+
+<!-- NHÂN VẬT -->
+<section class="py-20 bg-black/60">
+  <h2 class="text-4xl text-center mb-12">👻 Linh Hồn & Nhân Vật</h2>
+  <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+
+    <div class="bg-gray-900 rounded-2xl p-6 text-center shadow-lg hover:scale-105 transition">
+      <div class="text-6xl">👻</div>
+      <h3 class="text-2xl mt-4">Linh Hồn</h3>
+      <p class="mt-2 text-orange-200">Những vong hồn lang thang trong đêm tối.</p>
+    </div>
+
+    <div class="bg-gray-900 rounded-2xl p-6 text-center shadow-lg hover:scale-105 transition">
+      <div class="text-6xl">🧛‍♂️</div>
+      <h3 class="text-2xl mt-4">Ma Cà Rồng</h3>
+      <p class="mt-2 text-orange-200">Sinh vật bất tử sống trong bóng đêm.</p>
+    </div>
+
+    <div class="bg-gray-900 rounded-2xl p-6 text-center shadow-lg hover:scale-105 transition">
+      <div class="text-6xl">🧙‍♀️</div>
+      <h3 class="text-2xl mt-4">Phù Thủy</h3>
+      <p class="mt-2 text-orange-200">Bậc thầy của phép thuật hắc ám.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ĐĂNG KÝ THAM GIA -->
+<section class="py-20 px-6 bg-gradient-to-b from-black to-gray-900">
+  <h2 class="text-4xl text-center mb-10">📝 Đăng Ký Tham Gia Halloween Night</h2>
+  <form class="max-w-xl mx-auto bg-gray-900 p-8 rounded-2xl shadow-xl space-y-5">
+    <input type="text" placeholder="Họ và tên" class="w-full p-3 rounded bg-black text-orange-300 border border-orange-500 focus:outline-none" required>
+    <input type="email" placeholder="Email" class="w-full p-3 rounded bg-black text-orange-300 border border-orange-500 focus:outline-none" required>
+    <select class="w-full p-3 rounded bg-black text-orange-300 border border-orange-500">
+      <option>👻 Linh hồn</option>
+      <option>🧛‍♂️ Ma cà rồng</option>
+      <option>🧙‍♀️ Phù thủy</option>
+      <option>🧟‍♂️ Zombie</option>
+    </select>
+    <button type="submit" class="w-full py-3 bg-orange-500 text-black rounded-xl hover:bg-orange-400 transition">Đăng ký ngay</button>
+  </form>
+</section>
+
+<!-- LIÊN HỆ -->
+<section class="py-20 px-6">
+  <h2 class="text-4xl text-center mb-10">📬 Liên Hệ</h2>
+  <div class="max-w-3xl mx-auto grid md:grid-cols-2 gap-8">
+    <div class="bg-gray-900 p-6 rounded-2xl shadow-lg">
+      <p class="text-xl">👤 Nguyễn Hoàng Xuân Huy</p>
+      <p class="mt-2">📧 Email: halloween@night.com</p>
+      <p class="mt-2">📞 Hotline: 0123 456 789</p>
+    </div>
+    <div class="bg-gray-900 p-6 rounded-2xl shadow-lg">
+      <iframe class="w-full h-48 rounded-xl" src="https://maps.google.com/maps?q=Vietnam&t=&z=5&ie=UTF8&iwloc=&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- LINH HỒN BAY -->
+<div id="ghost-container"></div>
+
+<!-- FOOTER -->
+<footer class="py-8 text-center text-orange-400">
+  © 2025 Halloween Night | Bản quyền © Nguyễn Hoàng Xuân Huy | Thiết kế bằng HTML5 & Tailwind CSS
+</footer>
+
+<!-- NHẠC HALLOWEEN -->
+<audio id="bgMusic" loop>
+  <source src="https://cdn.pixabay.com/audio/2022/10/25/audio_5c9a2c2c67.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="toggleMusic()" class="fixed bottom-6 right-6 bg-orange-500 text-black px-4 py-3 rounded-full shadow-xl hover:bg-orange-400 transition">🎵</button>
+
+
+<script>
+  const container = document.getElementById('ghost-container');
+
+  function createGhost() {
+    const ghost = document.createElement('div');
+    ghost.className = 'ghost';
+    ghost.innerHTML = '👻';
+    ghost.style.left = Math.random() * 100 + 'vw';
+    ghost.style.animationDuration = 10 + Math.random() * 10 + 's';
+    container.appendChild(ghost);
+
+    setTimeout(() => ghost.remove(), 20000);
+  }
+
+  setInterval(createGhost, 1500);
+
+const music = document.getElementById('bgMusic');
+let musicOn = false;
+function toggleMusic() {
+  musicOn = !musicOn;
+  musicOn ? music.play() : music.pause();
+}
+</script>
+
+</body>
+</html>
